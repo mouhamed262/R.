@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Special Message</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+```
+    body {
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+    
+    .container {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 20px;
+        padding: 30px 25px;
+        text-align: center;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        max-width: 90%;
+        width: 100%;
+        max-width: 400px;
+        backdrop-filter: blur(10px);
+    }
+    
+    .title {
+        font-size: 24px;
+        color: #333;
+        margin-bottom: 25px;
+        font-weight: 600;
+    }
+    
+    .click-button {
+        background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+        color: white;
+        border: none;
+        padding: 15px 25px;
+        font-size: 16px;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        box-shadow: 0 8px 25px rgba(255, 107, 107, 0.3);
+        width: 100%;
+        max-width: 200px;
+    }
+    
+    .click-button:hover, .click-button:active {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 30px rgba(255, 107, 107, 0.4);
+        background: linear-gradient(45deg, #ff5252, #ff7979);
+    }
+    
+    .message {
+        display: none;
+        margin-top: 25px;
+        padding: 20px;
+        background: rgba(255, 240, 245, 0.9);
+        border-radius: 15px;
+        border-left: 4px solid #ff6b6b;
+        animation: fadeIn 0.8s ease-in;
+    }
+    
+    @keyframes fadeIn {
+        from { 
+            opacity: 0; 
+            transform: translateY(20px); 
+        }
+        to { 
+            opacity: 1; 
+            transform: translateY(0); 
+        }
+    }
+    
+    .message-text {
+        font-size: 15px;
+        line-height: 1.6;
+        color: #555;
+        font-style: italic;
+        text-align: left;
+    }
+    
+    .show {
+        display: block !important;
+    }
+    
+    @media (max-width: 480px) {
+        .container {
+            padding: 25px 20px;
+            margin: 10px;
+        }
+        
+        .title {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .click-button {
+            font-size: 14px;
+            padding: 12px 20px;
+        }
+        
+        .message-text {
+            font-size: 14px;
+        }
+    }
+</style>
+```
+
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Special Message 💌</h1>
+        <button class="click-button" id="toggleBtn" onclick="showMessage()">Click Here</button>
+
+```
+    <div class="message" id="specialMessage">
+        <div class="message-text">
+            Hello ✨<br><br>
+            I don't know when you will read this message, but I hope it reaches you at the right time<br><br>
+            If no one told you something beautiful today, I want to tell you that you are Beautiful 🌹<br><br>
+            I knew this message would reach you, but I didn't know when<br><br>
+            So if it reaches you while you are far from me<br>
+            I really want to tell you<br><br>
+            I missed you so much 💕<br><br>
+            If you have anything you want to say, I'm waiting for you, don't hesitate ❤️
+        </div>
+    </div>
+</div>
+
+<script>
+    let isMessageVisible = false;
+    
+    function showMessage() {
+        const message = document.getElementById('specialMessage');
+        const button = document.getElementById('toggleBtn');
+        
+        if (!isMessageVisible) {
+            message.classList.add('show');
+            button.textContent = 'Hide Message';
+            button.style.background = 'linear-gradient(45deg, #4ecdc4, #44a08d)';
+            isMessageVisible = true;
+        } else {
+            message.classList.remove('show');
+            button.textContent = 'Click Here';
+            button.style.background = 'linear-gradient(45deg, #ff6b6b, #ff8e8e)';
+            isMessageVisible = false;
+        }
+    }
+    
+    // تأكد من أن كل شيء محمل
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('Page loaded successfully');
+    });
+</script>
+```
+
+</body>
+</html>
